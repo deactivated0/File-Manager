@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=File Manager
+Comment=Browse folders and manage files on Wayland
+Exec=file-manager %U
+Icon=io.github.deactivated0.FileManager
+Terminal=false
+Categories=System;Utility;FileManager;
+MimeType=inode/directory;
+Keywords=Files;Folders;Archives;7z;
