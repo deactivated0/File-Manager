@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<defs>
+ <linearGradient id="back" x2="0" y2="100%"><stop stop-color="#c5757c"/><stop offset="1" stop-color="#a55867"/></linearGradient>
+ <linearGradient id="front" x2="0" y2="100%"><stop stop-color="#f5aeaa"/><stop offset="1" stop-color="#dc7f88"/></linearGradient>
+</defs>
+<path d="M5 17a4.5 4.5 0 0 1 4.5-4.5h14.2c2.1 0 3.1.7 4.5 2.2l3.1 3.2c.7.8 1.5 1.1 2.5 1.1H55a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z" fill="url(#back)" stroke="#b05c6d" stroke-opacity=".73"/>
+<path d="M7 24c.2-2.4 2.1-3.6 4.8-3.6h44.9c3 0 4.5 1.8 4 4.4l-2.5 22.8a4.6 4.6 0 0 1-4.5 4H10.2A4.4 4.4 0 0 1 5.8 47Z" fill="url(#front)" stroke="#b05c6d" stroke-opacity=".77"/>
+<path d="M9.8 24.1h47.4" fill="none" stroke="#fff" opacity=".5" stroke-width="1.15" stroke-linecap="round"/>
+<path d="M10.8 48.9h41.6" fill="none" stroke="#b05c6d" opacity=".19" stroke-width="1.05" stroke-linecap="round"/>
+<g fill="none" stroke="#f7fbff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M30 41V26l12-3v14m-12 4c0 3-8 5-8 1s8-6 8-1Zm12-4c0 3-8 5-8 1s8-6 8-1Z"/><path d="m31 29 11-3"/></g></svg>
