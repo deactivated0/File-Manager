@@ -1,0 +1,10 @@
+[
+  {
+    "source": "assets/screenshot-dark.png",
+    "destination": "media/visual-0.png"
+  },
+  {
+    "source": "assets/screenshot-light.png",
+    "destination": "media/visual-1.png"
+  }
+]
